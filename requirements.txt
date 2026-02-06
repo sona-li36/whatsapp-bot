@@ -1,2 +1,5 @@
 requests
 flask
+dateparser
+python-dotenv
+urllib3<2
